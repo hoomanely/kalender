@@ -349,6 +349,16 @@
       "avg_rasterizer_time_ms": 6.9953938715470025,
       "missed_build_budget_total": 31,
       "missed_rasterizer_budget_total": 34
+    },
+    {
+      "timestamp": "2026-06-10T09:54:50+00:00",
+      "run_number": "265",
+      "commit_sha": "d380a28ca10c3bf3535afd366af592de003336ec",
+      "scenario_count": 24,
+      "avg_build_time_ms": 4.872489322526232,
+      "avg_rasterizer_time_ms": 7.283577569732992,
+      "missed_build_budget_total": 34,
+      "missed_rasterizer_budget_total": 57
     }
   ]
 }
