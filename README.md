@@ -10,12 +10,12 @@ This branch stores generated performance artifacts from the Kalender profiling w
 
 | Metric | Value |
 |--------|-------|
-| Run | #265 (d380a28) |
-| Timestamp (UTC) | 2026-06-10T09:54:50+00:00 |
-| Average frame build time | 4.872489322526232 ms |
-| Average frame rasterizer time | 7.283577569732992 ms |
-| Missed build budget (total) | 34 |
-| Missed rasterizer budget (total) | 57 |
+| Run | #266 (bfdf8b1) |
+| Timestamp (UTC) | 2026-06-10T09:59:09+00:00 |
+| Average frame build time | 4.606032233781107 ms |
+| Average frame rasterizer time | 7.425027331898068 ms |
+| Missed build budget (total) | 33 |
+| Missed rasterizer budget (total) | 48 |
 | Scenario count | 24 |
 
 ## Latest Comparison Report
@@ -26,6 +26,7 @@ This branch stores generated performance artifacts from the Kalender profiling w
 
 | Run | Timestamp (UTC) | Avg Build (ms) | Avg Rasterizer (ms) | Missed Build | Missed Rasterizer |
 |-----|------------------|----------------|---------------------|--------------|-------------------|
+| #266 (bfdf8b1) | 2026-06-10T09:59:09+00:00 | 4.61 | 7.43 | 33 | 48 |
 | #265 (d380a28) | 2026-06-10T09:54:50+00:00 | 4.87 | 7.28 | 34 | 57 |
 | #261 (3fc9135) | 2026-05-06T06:47:31+00:00 | 4.82 | 7.00 | 31 | 34 |
 | #260 (fa9bd01) | 2026-05-04T07:36:46+00:00 | 3.67 | 5.22 | 20 | 9 |
@@ -45,4 +46,3 @@ This branch stores generated performance artifacts from the Kalender profiling w
 | #245 (0c23ead) | 2026-04-13T07:52:58+00:00 | 4.30 | 6.97 | 29 | 39 |
 | #244 (6d8b32a) | 2026-04-13T07:48:20+00:00 | 4.53 | 6.87 | 30 | 31 |
 | #243 (75472ae) | 2026-04-13T07:45:54+00:00 | 4.96 | 7.34 | 33 | 48 |
-| #242 (aa0ffac) | 2026-04-13T06:40:22+00:00 | 4.67 | 6.97 | 30 | 36 |
