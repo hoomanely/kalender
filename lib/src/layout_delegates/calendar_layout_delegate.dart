@@ -39,7 +39,12 @@ class CalendarLayoutDelegate extends MultiChildLayoutDelegate {
       final width = size.width;
       final height = size.height;
       final headerHeight = headerSize?.height ?? 0.0;
-      final maxHeight = height - headerHeight;
+      // hoomanely fork: clamp to >= 0. When the header is taller than the
+      // available height (degenerate/intermediate layout passes), `height -
+      // headerHeight` goes negative, producing invalid BoxConstraints and a
+      // performLayout assertion. Clamping yields a 0-height body for that pass
+      // (correct on the real pass) instead of crashing.
+      final maxHeight = (height - headerHeight).clamp(0.0, double.infinity);
 
       final constraints = BoxConstraints(
         minWidth: width,
